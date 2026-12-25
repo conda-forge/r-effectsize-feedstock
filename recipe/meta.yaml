@@ -3,7 +3,7 @@
 
 package:
   name: r-effectsize
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 38645ff1985461f386f7527b11a35ba946f27e047bfed95cf38f21e07247c52a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
